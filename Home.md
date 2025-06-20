@@ -1,3 +1,2 @@
-https://github.com/thairacha/G2/wiki
-
+![G2 Logo](Genessys2c.png)
 # Welcome to the G2 Documentation
