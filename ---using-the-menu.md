@@ -2,4 +2,4 @@
 
 Welcome to the G2 user guide section on using the menu.
 
-📄 [Click here to view or download the G2 Manual (PDF)](A1757.LavinaWattsArmes.DeathCertificate.pdf)
+_This page is a placeholder. Replace this stub with your content or link to a PDF._
