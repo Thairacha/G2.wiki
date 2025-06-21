@@ -1,3 +1,5 @@
 #    Using the Menu
 
-_This page is a placeholder. Replace this stub with your content or link to a PDF._
+<iframe src="G2 Manual.pdf" width="100%" height="600px">
+  This browser does not support PDFs. Please download the file instead: [Download PDF]G2 Manual.pdf)
+</iframe>
